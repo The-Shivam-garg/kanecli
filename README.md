@@ -1,4 +1,4 @@
-# Kane CLI + Claude Code: end-to-end checkout demo
+# Kane CLI + Antigravity Code: end-to-end checkout demo
 
 A tiny Next.js store (signup → checkout with coupon → confirmation) used to show an AI coding agent
 **finding a real bug with a plain-English browser test, fixing it, and proving the fix**.
@@ -9,7 +9,7 @@ What's inside:
 |---|---|
 | Next.js signup + checkout app | `app/`, `lib/pricing.js` |
 | Kane CLI test objective | `tests/checkout.objective.txt` |
-| Claude Code skill | `.claude/skills/kane-cli/SKILL.md`, `CLAUDE.md` |
+| Antigravity skill | `.Antigravity/skills/kane-cli/SKILL.md`, `Antigravity.md` |
 | Evidence runner | `scripts/run-e2e.sh` |
 | Evidence output | `evidence/` |
 
