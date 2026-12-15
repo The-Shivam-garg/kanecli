@@ -1,0 +1,1 @@
+Go to http://localhost:3000 and click "Get started". Sign up with email demo+kane@example.com and password Passw0rd123. On the checkout page enter coupon code SAVE10 and click Apply. Assert the total shows $44.10. Click "Place order" and assert the page shows "Order confirmed" and "You were charged $44.10".
