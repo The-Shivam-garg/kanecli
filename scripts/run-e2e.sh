@@ -10,6 +10,5 @@ OBJECTIVE="$(cat tests/checkout.objective.txt)"
 kane-cli run "$OBJECTIVE" --agent > "evidence/${LABEL}.ndjson" 2> "evidence/${LABEL}.stderr.log"
 CODE=$?
 echo "$CODE" > "evidence/${LABEL}.exitcode"
-echo "kane-cli exit code: $CODE (0 = passed, 1 = failed) -> evidence/${LABEL}.*"
-tail -n 1 "evidence/${LABEL}.ndjson"
+node scripts/summarize.js "evidence/${LABEL}.ndjson" | tee "evidence/${LABEL}.summary.txt"
 exit "$CODE"

@@ -1,0 +1,8 @@
+
+Update available: 0.10.15 → 0.10.17 — run `brew upgrade lambdatest/kane/kane-cli` to update
+
+Skill update available: not installed → 0.1.4 — run `kane-cli install skill`
+
+Running on: Desktop · Chrome
+evidence: 1 status_disagrees advisory(ies) — self-explained by triaged failure record(s)
+evidence: view locally with `kane-cli evidence serve /Users/shivam/.testmuai/kaneai/sessions/5740fee0-5b3d-42e8-80b6-5a668b44648d/evidence/77d77658-2949-479e-b22c-bc6e94ae895f.evidence`

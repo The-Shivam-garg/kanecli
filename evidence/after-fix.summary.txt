@@ -1,0 +1,3 @@
+Status : failed
+Issue : no result found (is kane-cli logged in and Chrome installed?)
+What to correct : check evidence/*.stderr.log

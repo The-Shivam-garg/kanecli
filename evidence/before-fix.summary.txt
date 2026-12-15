@@ -1,0 +1,3 @@
+Status : failed
+Issue : Reading the checkout total from the order summary: expected $44.10, but the page shows Total: $53.90
+What to correct : The app produces the wrong value. Fix the code that calculates it (not the test), then rerun.

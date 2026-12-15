@@ -1,0 +1,5 @@
+
+Update available: 0.10.15 → 0.10.17 — run `brew upgrade lambdatest/kane/kane-cli` to update
+
+Skill update available: not installed → 0.1.4 — run `kane-cli install skill`
+
